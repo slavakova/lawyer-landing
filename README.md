@@ -22,8 +22,13 @@ npm run build
 - `src/App.jsx`
 - `src/styles.css`
 
+## Важно
+
+Tailwind подключен через CDN в `index.html`.
+Отдельная npm-настройка Tailwind в этом проекте не используется.
+
 ## Публикация на GitHub
 
 1. Создай новый репозиторий на GitHub.
 2. Загрузи все файлы из этой папки.
-3. Для деплоя можно использовать Vercel, Netlify или GitHub Pages.
+3. Для деплоя используй Vercel или Netlify.
